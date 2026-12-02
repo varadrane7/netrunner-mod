@@ -1,5 +1,6 @@
 {
   "name": "netrunner-mod",
+  "description": "NetRunner, a cyberpunk HUD mod for Claude Code.",
   "owner": { "name": "Varad Rane" },
   "plugins": [{ "name": "netrunner", "source": "./", "description": "Cyberpunk HUD for Claude Code." }]
 }

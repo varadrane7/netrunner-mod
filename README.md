@@ -1,6 +1,6 @@
 # NetRunner
 
-A cyberpunk HUD mod for Claude Code. It uses red-on-black lines, cyan for interactive accents and a single yellow emphasis per region. Chamfered frames, label tabs and microtext come from the visual grammar of Cyberpunk 2077 UI art; no icons, logos or layouts are copied.
+A cyberpunk HUD mod for Claude Code. It uses red-on-black lines, cyan for interactive accents and a single yellow emphasis per region. Chamfered frames, label tabs and microtext draw on cyberpunk game interfaces; no icons, logos or layouts are copied.
 
 ## Install
 
@@ -65,3 +65,11 @@ claude plugin test .
 ```bash
 claude --plugin-dir .
 ```
+
+## Disclaimer
+
+NetRunner is an unofficial fan-style project. It is not affiliated with, endorsed by or sponsored by CD PROJEKT RED, R. Talsorian Games, Wizards of the Coast, Null Signal Games or Anthropic. All trademarks belong to their owners.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
