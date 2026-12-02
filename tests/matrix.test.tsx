@@ -4,7 +4,7 @@ import type { AgentInfo, On } from 'claude-code'
 import { expect, mock, test } from 'claude-code/testing'
 
 const WIDTHS = [80, 120, 180] as const
-const PALETTE = { cyan: '#30D8F0', green: '#18E478', alert: '#F00C3C' }
+const PALETTE = { cyan: '#30D8F0', green: '#18E478', alert: '#FF5C7A' }
 
 const agent = (id: string, description: string, type: string, status: AgentInfo['status'], taskStatus: AgentInfo['taskStatus']): AgentInfo => ({
   id,
@@ -289,7 +289,7 @@ test('after /clear the HUD and pane redraw, settings and tab kept', async ($, on
     expect((await ui.find({ type: 'Text', text: /MEMORY WIPED/ }))).toBeDefined()
     // The clouds palette's line color survived the clear.
     const heading = await ui.find({ type: 'Text', text: /^EVENT LOG $/ })
-    expect(heading?.props.color).toBe('#C83CF0')
+    expect(heading?.props.color).toBe('#DA7BF7')
     await ui.press({ key: 'tab-tools' })
     expect(await ui.find({ type: 'Text', text: /NO TRAFFIC/ })).toBeDefined()
     await ui.unmount()

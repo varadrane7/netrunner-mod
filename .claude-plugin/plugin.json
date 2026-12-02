@@ -1,6 +1,6 @@
 {
   "name": "netrunner",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Cyberpunk HUD for Claude Code: red-on-black HUD band, chevron spinner, ICE BREACH tool rows and a NetWatch pane.",
   "author": { "name": "Varad Rane", "url": "https://github.com/varadrane7" },
   "license": "MIT",

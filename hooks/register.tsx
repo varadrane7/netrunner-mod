@@ -331,7 +331,7 @@ export const register: Register = on => {
     }
     const m = await read($, motion)
     const t = await read($, theme)
-    return { text: `NETRUNNER v0.1.0 · MOTION ${m.toUpperCase()} · THEME ${t.toUpperCase()}\nusage: /cyber motion off|low|high · /cyber theme red|clouds` }
+    return { text: `NETRUNNER v0.1.1 · MOTION ${m.toUpperCase()} · THEME ${t.toUpperCase()}\nusage: /cyber motion off|low|high · /cyber theme red|clouds` }
   })
 
   // ── HUD strip above the prompt ───────────────────────────────────────────
@@ -466,10 +466,10 @@ export const register: Register = on => {
     return (
       <Box flexDirection="column">
         <Box flexDirection="row" justifyContent="space-between">
-          <Box flexDirection="row">
+          <Box flexDirection="row" gap={1}>
             {TABS.map(x => (
               <Button key={`tab-${x.id}`} hotkey={x.hotkey} plain onPress={() => update($, tab, () => x.id as Tab)}>
-                <Text bold backgroundColor={x.id === active ? p.yellow : p.teal} color={x.id === active ? p.ink : p.cyan}>
+                <Text bold backgroundColor={x.id === active ? p.yellow : p.tab} color={x.id === active ? p.ink : p.hot}>
                   {` ${x.label} `}
                 </Text>
               </Button>
