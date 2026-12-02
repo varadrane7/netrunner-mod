@@ -6,10 +6,25 @@ import { expect, mock, test } from 'claude-code/testing'
 const WIDTHS = [80, 120, 180] as const
 const PALETTE = { cyan: '#30D8F0', green: '#18E478', alert: '#F00C3C' }
 
+const agent = (id: string, description: string, type: string, status: AgentInfo['status'], taskStatus: AgentInfo['taskStatus']): AgentInfo => ({
+  id,
+  description,
+  type,
+  status,
+  kind: 'local_agent',
+  taskStatus,
+  label: description,
+  startTime: 1_000_000,
+  cwd: '/',
+  tokenCount: 0,
+  tokenSamples: [],
+  hasRow: true,
+})
+
 const AGENTS: AgentInfo[] = [
-  { id: 'a1', description: 'Scan the auth module for token handling', type: 'Explore', status: 'running' },
-  { id: 'a2', description: 'Write tests', type: 'general-purpose', status: 'completed' },
-  { id: 'a3', description: 'A very long description that has to be clipped inside the card frame', type: 'Plan', status: 'waiting' },
+  agent('a1', 'Scan the auth module for token handling', 'Explore', 'running', 'running'),
+  agent('a2', 'Write tests', 'general-purpose', 'completed', 'completed'),
+  agent('a3', 'A very long description that has to be clipped inside the card frame', 'Plan', 'waiting', 'running'),
 ]
 
 type Opts = { agents?: AgentInfo[]; deny?: string; opened?: unknown[] }
