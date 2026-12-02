@@ -1,0 +1,6 @@
+{
+  "name": "netrunner",
+  "version": "0.1.0",
+  "description": "Cyberpunk HUD for Claude Code: red-on-black HUD band, chevron spinner, ICE BREACH tool rows and a NetWatch pane.",
+  "types": "./types/index.d.ts"
+}

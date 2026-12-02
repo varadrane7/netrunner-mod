@@ -1,0 +1,5 @@
+{
+  "name": "netrunner-mod",
+  "owner": { "name": "Varad Rane" },
+  "plugins": [{ "name": "netrunner", "source": "./", "description": "Cyberpunk HUD for Claude Code." }]
+}
